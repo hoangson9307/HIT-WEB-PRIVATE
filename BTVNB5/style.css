@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  padding: 60px;
+  background-color: aquamarine;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+}
+h1 {
+  display: block;
+  text-align: center;
+}
+p {
+  display: block;
+  text-align: center;
+}
+a {
+  text-decoration: none;
+}
+nav {
+  background-color: black;
+  color: white;
+}
